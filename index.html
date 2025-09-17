@@ -35,7 +35,7 @@
         }
 
         .dark .img1 {
-            content: url("./wad_assignment_img/bouque3.png");
+            content: url("./bouque3.png");
             opacity: 15%;
             z-index: -1;
         }
@@ -46,7 +46,7 @@
         }
 
         .light .img1 {
-            content: url("./wad_assignment_img/bouque2.png");
+            content: url("./bouque2.png");
             opacity: 35%;
             z-index: -1;
         }
@@ -80,11 +80,11 @@
 
 <body>
     <header>
-        <img src="./wad_assignment_img/dark.png" alt="dark" class="dark" id="toggleBtn">
-        <img src="./wad_assignment_img/light.png" alt="light" class="light" id="toggleBtn1">
+        <img src="./dark.png" alt="dark" class="dark" id="toggleBtn">
+        <img src="./light.png" alt="light" class="light" id="toggleBtn1">
     </header>
     <main>
-        <img src="./wad_assignment_img/bouque2.png" alt="image" class="img1">
+        <img src="./bouque2.png" alt="image" class="img1">
         <h1>
             Error : 404 <br>
             Page not Found
@@ -104,14 +104,14 @@
         toggleBtn.addEventListener("click", () => {
             document.body.classList.add("dark");
             document.body.classList.remove("light");
-            mainImage.src = "./wad_assignment_img/bouque3.png";
+            mainImage.src = "./bouque3.png";
             mainImage.style.opacity = "0.15";
         });
 
         toggleBtn1.addEventListener("click", () => {
             document.body.classList.add("light");
             document.body.classList.remove("dark");
-            mainImage.src = "./wad_assignment_img/bouque2.png";
+            mainImage.src = "./bouque2.png";
             mainImage.style.opacity = "0.35";
         });
     </script>
@@ -121,5 +121,6 @@
 <footer>
     <p>&copy;2025. All rights reserved.</p>
 </footer>
+
 
 </html>
